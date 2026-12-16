@@ -1,3 +1,6 @@
+# After-dinner kitchen candle, weighed in grams for a first-timer.
+# Blend maths: 7 + 5 + 2.5 + 1.5 = 16 g fragrance into 180 g wax.
+# Temperatures are Celsius; cure time is counted in full days.
 import os
 
 ENTRY = """Mahogany Teakwood, After Dinner - an original inspired-by kitchen candle
